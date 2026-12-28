@@ -1,0 +1,6 @@
+commandsPreDeploy:
+  - id: e2e-pre-3
+    label: E2E pre-deploy of PR 3
+    type: command
+    command: echo "E2E pre-deploy of PR 3"
+    context: all
