@@ -1,1 +1,1 @@
-promotion branches end to end test: E2E_S2
+git version of S2
